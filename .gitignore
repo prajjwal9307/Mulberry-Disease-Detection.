@@ -23,12 +23,6 @@ data/
 dataset/
 *.zip
 
-# Model files (optional - if large)
-*.h5
-*.hdf5
-*.pt
-*.pth
-*.ckpt
 
 # TensorFlow / PyTorch cache
 .cache/
